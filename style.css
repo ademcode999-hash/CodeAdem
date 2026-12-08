@@ -207,6 +207,7 @@ body.dark-mode .btn.secondary {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
   width: 400px;
   height: 500px;
+  margin: 7px;
 }
 
 .mod-section {
